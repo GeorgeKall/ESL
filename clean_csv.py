@@ -13,6 +13,7 @@ VARS = [
     ("X1SEX","sex"),  # Student's sex
               # 1 = Male, 2 = Female, -9 = Missing
     ("X1RACE","race"),  # Student's race/ethnicity composite
+
                # 1 = Amer. Indian/Alaska Native, non-Hispanic
                # 2 = Asian, non-Hispanic
                # 3 = Black/African-American, non-Hispanic
@@ -22,6 +23,7 @@ VARS = [
                # 7 = Native Hawaiian/Pacific Islander, non-Hispanic
                # 8 = White, non-Hispanic
                # -9 = Missing
+
     ("X1HISPANIC","hispanic"),  # Student is Hispanic/Latino/Latina composite
                    # 0 = No, 1 = Yes, -9 = Missing
     ("X1NATIVELANG","native_language"),  # Student's native language -5 so it is suppresed
@@ -31,6 +33,7 @@ VARS = [
     # Family background (possible proxies for the sensitive attributes)
     ("X1SES","socio-economic_status"),  # Socio-economic status composite (continuous)
     ("X1FAMINCOME","family_income"),  # Total family income from all sources 2008
+
                     # 1 = <= $15,000
                     # 2 = > $15,000 and <= $35,000
                     # 3 = > $35,000 and <= $55,000
@@ -46,6 +49,7 @@ VARS = [
                     # 13 = > $235,000
                     # -8 = Unit non-response, 
                     # -9 = Missing
+
     ("X1POVERTY","poverty"),  # Poverty indicator (relative to 100% of Census poverty threshold)
                   # 0 = At or above poverty threshold, 1 = Below poverty threshold
                   # -8 = Unit non-response, -9 = Missing
@@ -60,6 +64,7 @@ VARS = [
                  # 5 = Master's degree
                  # 7 = Ph.D/M.D/Law/other high level professional degree
                  # -8 = Unit non-response, -9 = Missing
+
     ("X1MOMEDU","mothers_education"),  # Mother's/female guardian's highest level of education
                  # 0 = No bio/adoptive/step-mother in household
                  # 1 to 7 = same codes as X1PAREDU
@@ -74,6 +79,7 @@ VARS = [
                   # 3 = Currently working part time (< 35 hrs/wk)
                   # 4 = Currently working full time (>= 35 hrs/wk)
                   # -8 = Unit non-response, -9 = Missing
+
     ("X1PAR2EMP","parent2_employment"),  # Parent 2: employment status
                   # 1 to 4 = same codes as X1PAR1EMP
                   # -7 = Item legitimate skip/NA, -8 = Unit non-response, -9 = Missing
@@ -92,6 +98,7 @@ VARS = [
                      # -8 = Unit non-response, -9 = Missing
 
     # Student attitudes and school feeling (all continuous scales, no value labels)
+
     ("X1MTHID","math_identity"),  # Scale of student's mathematics identity
     ("X1MTHUTI","math_utility"),  # Scale of student's mathematics utility
     ("X1MTHEFF","math_self_efficacy"),  # Scale of student's mathematics self-efficacy

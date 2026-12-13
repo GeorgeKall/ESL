@@ -1,10 +1,7 @@
 .venv/
 venv/
-<<<<<<< Updated upstream
-.env
-=======
 .env
 hsls09_16_student_pets_pear_v1_0.csv
 .jupyter/
 .jupyter_ystore.db
->>>>>>> Stashed changes
+
