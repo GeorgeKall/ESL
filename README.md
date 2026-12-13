@@ -46,3 +46,8 @@ jupyter notebook
 ```
 
 Or open the project in VS Code and select the `.venv` Python interpreter as your notebook kernel.
+
+
+### Dataset 
+
+The dataset we use is from the High School Longitudinal Study of 2009 (HSLS:09) of more than 21,000 9th graders in 944 schools, conducted by National Center for Education Statistics US. We used part of the public available data, that you can find and download here [https://nces.ed.gov/datalab/onlinecodebook/session/codebook/89cc3268-db62-4561-8f36-41f8b0a570b3]()
